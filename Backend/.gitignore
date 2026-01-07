@@ -1,0 +1,37 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output (if any)
+dist/
+
+# Uploaded files (videos, audio, frames)
+src/data/uploads/
+src/data/audio/
+src/data/frames/
+
+# Temporary files
+*.tmp
+*.wav
+*.mp3
+
+# ffmpeg artifacts
+*.log
+
+# Editor config
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/

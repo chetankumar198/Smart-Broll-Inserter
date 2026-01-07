@@ -1,0 +1,33 @@
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: #92c0ed;
+  text-align: left;
+}
+
+.logo {
+  display: none;
+}
+
+.read-the-docs {
+  display: none;
+}
+
+
+@keyframes logo-spin {
+  from {
+    transform: none;
+  }
+  to {
+    transform: none;
+  }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
